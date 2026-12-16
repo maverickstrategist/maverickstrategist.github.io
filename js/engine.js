@@ -595,7 +595,7 @@ function wrapPartialResult(fullHTML) {
         font-weight:700;font-size:0.95rem;
         text-decoration:none;margin-bottom:8px;margin-right:8px;
       ">📱 Kindle — $9.99 →</a>
-      <a href="https://www.amazon.com/dp/B0GZN2Z3V6" target="_blank" style="
+      <a href="https://www.amazon.co.uk/dp/B0GZN2Z3V6" target="_blank" style="
         display:inline-block;
         background:#1a1a2e;color:#c9a84c;
         border:2px solid #c9a84c;
